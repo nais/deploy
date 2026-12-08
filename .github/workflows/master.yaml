@@ -160,8 +160,8 @@ jobs:
           version: ${{ needs.build_and_push.outputs.hookd_chart_version }}
           targets: |
             [
-              { "target": { "kind": "management", "tenant": "ci-nais" }, "wait": true },
-              { "target": { "kind": "management" } }
+              { "target": { "legacy_deploy": "enabled", "kind": "management", "tenant": "ci-nais" }, "wait": true },
+              { "target": { "legacy_deploy": "enabled", "kind": "management" } }
             ]
 
       - name: "Deploy deployd"
@@ -171,10 +171,10 @@ jobs:
           version: ${{ needs.build_and_push.outputs.deployd_chart_version }}
           targets: |
             [
-              { "target": { "kind": "tenant", "tenant": "ci-nais" }, "wait": true },
-              { "target": { "kind": "onprem", "tenant": "ci-nais" }, "wait": true },
-              { "target": { "kind": "tenant" } },
-              { "target": { "kind": "onprem" } }
+              { "target": { "legacy_deploy": "enabled", "kind": "tenant", "tenant": "ci-nais" }, "wait": true },
+              { "target": { "legacy_deploy": "enabled", "kind": "onprem", "tenant": "ci-nais" }, "wait": true },
+              { "target": { "legacy_deploy": "enabled", "kind": "tenant" } },
+              { "target": { "legacy_deploy": "enabled", "kind": "onprem" } }
             ]
 
   release:
