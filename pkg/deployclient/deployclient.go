@@ -22,7 +22,7 @@ type TemplateVariables map[string]any
 const (
 	DefaultOwner                 = "navikt"
 	DefaultDeployServer          = "deploy.nav.cloud.nais.io:443"
-	DefaultOtelCollectorEndpoint = "https://collector-internet.external.prod-gcp.nav.cloud.nais.io"
+	DefaultOtelCollectorEndpoint = "https://collector-internet.external.prod-gcp.nav.cloud.nais.io/v1/traces"
 	DefaultTracingDashboardURL   = "https://grafana.nav.cloud.nais.io/d/cdxgyzr3rikn4a/deploy-tracing-drilldown?var-trace_id="
 	DefaultDeployTimeout         = time.Minute * 10
 )
